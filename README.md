@@ -10,9 +10,11 @@ Status: all 75 lessons are written. The videos will follow on YouTube.
 ## Start
 
 1. Install [uv](https://docs.astral.sh/uv/). It also installs Python for you.
-2. In this folder, run:
+2. Get the course files and test them. If you do not have Git yet, choose **Code**, then **Download ZIP** on this page instead of the first line.
 
 ```
+git clone https://github.com/ali7ali/learn-python-with-ali.git
+cd learn-python-with-ali
 uv sync
 uv run pytest
 ```
