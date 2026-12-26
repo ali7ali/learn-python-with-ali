@@ -1,0 +1,4 @@
+{"messages": [{"role": "user", "content": "What is a list?"}, {"role": "assistant", "content": "A list keeps many values in order."}]}
+{"messages": [{"role": "user", "content": "What is a set?"}, {"role": "assistant", "content": ""}]}
+{"messages": [{"role": "user", "content": "What is a tuple?"}]}
+{"messages": [{"role": "user", "content": "What is a dict?"}, {"role": "assistant", "content": "A dict finds a value by its key."}]}

@@ -1,0 +1,62 @@
+[project]
+name = "learn-python-with-ali"
+version = "0.1.0"
+description = "A free Python course for students who will specialize in AI."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "einops>=0.8.2",
+    "fastapi[standard]>=0.168",
+    "jupyterlab>=4.7",
+    "matplotlib>=3.11",
+    "numpy>=2.5",
+    "pandas>=3.1",
+    "polars>=2.2",
+    "requests>=2.34",
+]
+
+[dependency-groups]
+dev = ["httpx2>=2.0", "mypy>=2.5", "pytest>=9.2", "ruff>=0.17"]
+# Only needed for the PyTorch lessons in Part 9. It is a large download: uv sync --group ai
+ai = ["torch>=2.16"]
+# Only needed to build the videos: uv sync --group video
+video = [
+    "kokoro-onnx>=0.6; python_version < '3.14'",
+    "markdown>=3.8",
+    "playwright>=1.60",
+    "pillow>=11",
+    "scipy>=1.15",
+    "soundfile>=0.13",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "lessons"]
+# Every lesson has its own test_lesson.py, so the names repeat
+addopts = "--import-mode=importlib"
+# These folders are small projects of their own. test_lesson.py runs their tests.
+norecursedirs = [
+    ".*",
+    "example",
+    "39-text-dataset/tests",
+    "45-mini-numpy/tests",
+    "72-packaging/tests",
+    "74-runlog/tests",
+    "75-release/tests",
+]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+# Lessons show type(True) on purpose. They also use simple forms before the special tools are known:
+# split for a list of words, zip for pairs, and append in a loop.
+ignore = ["UP003", "SIM905", "RUF007", "PERF402"]
+
+[tool.ruff.lint.per-file-ignores]
+# This lesson shows breakpoint() on purpose
+"lessons/10-debugging/accuracy_stop.py" = ["T100"]
+# This notebook is broken on purpose
+"lessons/54-notebooks/broken.ipynb" = ["F821"]

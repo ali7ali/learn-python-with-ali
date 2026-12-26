@@ -1,0 +1,46 @@
+# Files from the AI course: reference only, not part of this course
+/04 - Vectors/
+/Learn AI with Ali - syllabus.pdf
+
+# Large media: goes to YouTube, not to Git
+*.mp4
+*.mov
+*.wav
+*.mp3
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Secrets
+.env
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+build/
+
+# Finished videos
+/videos/
+
+# Files that the lesson programs write
+/lessons/*/out/
+dist/
+
+# Your own voice: large and private
+/recordings/
+
+# Only needed to make the videos, not to learn: kept on the PC
+/brand/
+/tools/
+/tests/
+/syllabus/lessons.toml
+/lessons/_template/
+/lessons/*/scenes.py
+/lessons/*/fact-check.md

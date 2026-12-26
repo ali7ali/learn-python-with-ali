@@ -1,0 +1,9 @@
+<h1>The library robot</h1>
+
+A small robot lived in a library, and every night it read one book.
+
+It did not understand the first book.   It did not understand the second book either.
+
+But it counted the words, and after a hundred books it could guess the next word.
+
+Home | Books | Contact

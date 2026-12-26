@@ -1,0 +1,21 @@
+# Dark colors, like in the videos. Use it with plt.style.use(...)
+figure.facecolor: 0a1830
+savefig.facecolor: 0a1830
+axes.facecolor: 050d1c
+axes.edgecolor: 8296b5
+axes.labelcolor: ffffff
+axes.titlecolor: ffffff
+axes.prop_cycle: cycler("color", ["38bdf8", "fbd400", "4ade80", "f87171"])
+axes.grid: True
+axes.axisbelow: True
+grid.color: 2c4268
+xtick.color: dbe3ef
+ytick.color: dbe3ef
+text.color: ffffff
+legend.facecolor: 10233f
+legend.edgecolor: 2c4268
+lines.linewidth: 3
+font.size: 14
+figure.figsize: 6.4, 3.6
+figure.constrained_layout.use: True
+savefig.dpi: 200

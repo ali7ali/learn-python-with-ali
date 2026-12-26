@@ -1,0 +1,4 @@
+model,loss,epochs
+small,0.42,10
+medium,0.27,20
+large,0.19,20

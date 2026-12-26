@@ -1,0 +1,5 @@
+import os
+def  Average( numbers ):
+    total=sum( numbers )
+    result = 0
+    return total/len(numbers)
